@@ -1,6 +1,12 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>
+    // A password-reset link that lands on the home page: hand it (with its token) to the reset page.
+    if (/(^|[#&?])type=recovery(&|$)/.test(location.hash + location.search)) {
+      location.replace("reset-password.html" + location.search + location.hash);
+    }
+  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DietDial</title>
